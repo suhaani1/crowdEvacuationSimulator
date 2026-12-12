@@ -24,7 +24,7 @@ except ImportError:
     bpy = None
 
 # ------------------------------ SETTINGS -----------------------------------
-NPZ_PATH = r"C:\Users\Suyash Choudhary\Downloads\crowdEvacuationSimulator-main\crowdEvacuationSimulator-main\crowd_out\crowd_positions.npz"
+NPZ_PATH = r"C:\Users\Suyash Choudhary\Downloads\crowdEvacuationSimulator-main\crowdEvacuationSimulator-main\crowd_out_yourmodel\crowd_positions.npz"
 SPEED_UP = 10.0        # 10 = playback runs 10x faster than real time
 FPS = 24
 PERSON_W = 0.45        # body width (m)
